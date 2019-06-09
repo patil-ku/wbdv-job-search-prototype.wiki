@@ -1,6 +1,6 @@
 # Prototype
 
-## Heroku Link to our prototype- 
+## Heroku Link to our prototype - 
 
 [https://fast-garden-45802.herokuapp.com/](https://fast-garden-45802.herokuapp.com/) 
 
@@ -12,11 +12,11 @@ The GitHub Jobs API allows us to search, and view jobs with JSON over HTTP.
 
 To get the JSON representation of any search result or job listing, we can append .json to the URL and use on the HTML GitHub Jobs site.
 
-For example, when searching for Python jobs near New York on the site I am taken to this url:
+For example, when searching for Python jobs near New York on the site I am taken to this url :
 
 [https://jobs.github.com/positions?description=python&location=new+york](https://jobs.github.com/positions?description=python&location=new+york)
 
-To get the JSON representation of those jobs I just use positions.json:
+To get the JSON representation of those jobs I just use positions.json :
 
 [https://jobs.github.com/positions.json?description=python&location=new+york](https://jobs.github.com/positions.json?description=python&location=new+york)
 
@@ -50,7 +50,7 @@ The API also supports pagination. /positions.json, for example, will only return
 
 Pagination starts by default at 0.
 
-Examples
+Examples :
 
 [https://jobs.github.com/positions.json?description=ruby&page=1](https://jobs.github.com/positions.json?description=ruby&page=1)
 
