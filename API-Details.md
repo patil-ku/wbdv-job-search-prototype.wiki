@@ -51,7 +51,7 @@ Examples :
 [https://jobs.github.com/positions.json?page=1&search=code](https://jobs.github.com/positions.json?page=1&search=code)
 
 ### [Company details API](https://www.fullcontact.com/developer/company-api/)
-Sample OUTPUT 
+
 
  Use the company method with a domain as the lookup parameter to find information about a specific company by domain. You must also include the apiKey parameter in the query. This endpoint supports GET requests only.
 
@@ -59,6 +59,8 @@ Authentication
 All requests to all endpoints require you to specify your unique API key. The API Key is assigned to you by FullContact and is used to identify and authorize each request. Your API key should be kept private, and should never be displayed publicly.
 
 The primary and recommended method for authenticating with FullContact is to specify the API key in the HTTP request header using an extended header field with the name X-FullContact-APIKey.
+
+Sample OUTPUT 
 ```json
 {
     "status" : 200,
