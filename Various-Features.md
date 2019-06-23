@@ -6,7 +6,7 @@ Student
 - Student can search for several jobs by companies using the search button on the top left corner
 Recruiter 
 - Search for students based on skills using the search button on the top left corner.
-
+![Job Search](https://github.com/patil-ku/wbdv-job-search-prototype/blob/master/Resources/Job%20Search%20Basic.PNG)
 ## Follow/Unfollow feature 
 -After logging In the user can search for jobs based on description like skills and Location of preference
 -Based on the search results the user is navigated to the results of the search criteria where alice can click on any row of the job 
