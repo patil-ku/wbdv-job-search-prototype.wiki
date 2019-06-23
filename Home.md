@@ -13,5 +13,5 @@
 
 ## Explore Features
 
-You can explore the various features supported my are website by referring to this link.
+You can explore the various features supported by our website by referring to this link.
 [Website Features](https://github.com/patil-ku/wbdv-job-search-prototype/wiki/Various-Features)
