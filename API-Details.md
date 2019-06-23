@@ -49,3 +49,5 @@ Examples :
 [https://jobs.github.com/positions.json?description=ruby&page=1](https://jobs.github.com/positions.json?description=ruby&page=1)
 
 [https://jobs.github.com/positions.json?page=1&search=code](https://jobs.github.com/positions.json?page=1&search=code)
+
+### [Company details API](https://www.fullcontact.com/developer/company-api/)
