@@ -1,0 +1,17 @@
+## User to User Relationship
+The project supports a user to user relation. This feature is achieved after the user registers on the portal these users on the website are allowed to follow each other using the search user functionality of the website.
+Once a user has followed another user they can validate the user to user relation established between them in their profile section. 
+Under the profile window, the student can see the users that he has decided to follow and the users that are following them
+Recruiters can see all the students which they have marked as selected candidates.
+## User to Domain Object Relationship
+The project supports this criterion as the users on the website once registered has different roles around the domain objects which are “JOBS” and the “COMPANY”
+The recruiter once registered on the website can use his profile section tab to create a new job on the application portal. This job is saved in the local relational database and concat with results of the third party GitHub job api while searching from the homepage.
+The student on the website can search and filter jobs using companies once they have short lised a certain job they can save this job to their profile for completing the application process in the future.
+## Domain to Domain Object Relationship
+The projects fulfils the requirement as the two domain objects “Jobs” and “Company” relates to one other. One company can have multiple jobs of different profile mapped to it.
+Steps - 
+* As a recruiter login to the website 
+* Go to the profile section
+* Click on add job 
+* Create a job and save details the job is now mapped to a company and could be searched by students using company profiles.
+* Click on all added jobs on the recruiters profile and delete a job to drop the mapping.
