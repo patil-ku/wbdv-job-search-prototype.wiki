@@ -1,13 +1,14 @@
 ## Search feature 
 There multiple ways to check this out
 - Both a student and recruiter can use the search for peoples tab to search for different people who are registered onto the portal.
+![Job Search](https://github.com/patil-ku/wbdv-job-search-prototype/blob/master/Resources/Job%20Search%20Basic.PNG)
 - On the home page of the website, the users can use the search functionality to search for several jobs based on the skills and the location they prefer.
 Student
 - Student can search for several jobs by companies using the search button on the top left corner
 ![Search by companies](https://github.com/patil-ku/wbdv-job-search-prototype/blob/master/Resources/Company%20Search.PNG)
 Recruiter 
 - Search for students based on skills using the search button on the top left corner.
-![Job Search](https://github.com/patil-ku/wbdv-job-search-prototype/blob/master/Resources/Job%20Search%20Basic.PNG)
+
 
 ## LoggedIn user feed
 Once the user has logged into the website it can search for several jobs using the home page search functionalities which uses a third party external api to fetch details based on the latest feed. 
