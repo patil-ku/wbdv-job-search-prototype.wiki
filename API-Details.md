@@ -12,7 +12,7 @@ For example, when searching for Python jobs near New York on the site I am taken
 
 To get the JSON representation of those jobs we just use positions.json :
 
-[https://jobs.github.com/positions.json](https://jobs.github.com/positions.json?description=python&location=new+york)
+[https://jobs.github.com/positions.json](https://jobs.github.com/positions.json)
 
 ## Example API QUERY :
 
