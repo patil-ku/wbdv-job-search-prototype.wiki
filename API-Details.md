@@ -10,9 +10,9 @@ For example, when searching for Python jobs near New York on the site I am taken
 
 [https://jobs.github.com/positions?description=python&location=new+york](https://jobs.github.com/positions?description=python&location=new+york)
 
-To get the JSON representation of those jobs I just use positions.json :
+To get the JSON representation of those jobs we just use positions.json :
 
-[https://jobs.github.com/positions.json?description=python&location=new+york](https://jobs.github.com/positions.json?description=python&location=new+york)
+[https://jobs.github.com/positions.json](https://jobs.github.com/positions.json?description=python&location=new+york)
 
 ## Example API QUERY :
 
