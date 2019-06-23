@@ -14,4 +14,22 @@ Steps -
 * Go to the profile section
 * Click on add job 
 * Create a job and save details the job is now mapped to a company and could be searched by students using company profiles.
-* Click on all added jobs on the recruiters profile and delete a job to drop the mapping.
+* Click on all added jobs on the recruiter's profile and delete a job to drop the mapping.
+## One to Many Relationship
+The project supports the requirement as the two users (Students and recruiters) and the two domain objects (“Jobs” and “Company”)  relates to one other. 
+Each student on the website can save multiple jobs to their profile. These jobs can be searched using the skill search functionalities or using the search based on the companies.
+Each recruiter can add more than one job to the website may be of different companies or of the same company having different profiles.
+Steps (Recruiter) - 
+* As a recruiter login to the website 
+* Go to the profile section
+* Click on add job 
+* Create a job and save details the job is now mapped to a company and could be searched by students using company profiles.
+* Click on all added jobs in the recruiter's profile and delete a job to drop the mapping.
+Steps (Student) - 
+* As a Student login to the website 
+* Search for a job using the basic search function on the home tab, or you can do a more refined search using the search based on the companies.
+* Once you find an appropriate job click on “Add job to Profile” and the job is mapped to a student
+* To delink the relation go to the student profile section
+* Click on all saved jobs 
+* Click on remove job button.
+
