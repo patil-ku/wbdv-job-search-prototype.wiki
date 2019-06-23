@@ -1,0 +1,16 @@
+## Search feature 
+There multiple ways to check this out
+- Both a student and recruiter can use the search for peoples tab to search for different people who are registered onto the portal.
+- On the home page of the website, the users can use the search functionality to search for several jobs based on the skills and the location they prefer.
+Student
+- Student can search for several jobs by companies using the search button on the top left corner
+Recruiter 
+- Search for students based on skills using the search button on the top left corner.
+
+## Follow/Unfollow feature 
+-After logging In the user can search for jobs based on description like skills and Location of preference
+-Based on the search results the user is navigated to the results of the search criteria where alice can click on any row of the job 
+-  Also, the user can save this job into his profile using the Add job to profile button at the bottom
+-Going into the profile user can see these saved jobs in his profile
+- Also, a User can search for users from the top right corner and follow a user which also allows a user to see the followed user’s profile in his own profile page.
+
