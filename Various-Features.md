@@ -22,7 +22,7 @@ Once the user has logged into the website it can search for several jobs using t
 - Also, a User can search for users from the top right corner and follow a user which also allows a user to see the followed user’s profile in his own profile page.
 ![Mark Applicant feature](https://github.com/patil-ku/wbdv-job-search-prototype/blob/master/Resources/Recruiter%20Search%20Users%20By%20Skill.PNG)
 
-## anonymous user 
+## Anonymous user 
 An anonymous user once visits the website.
 They can check for the current job trends by using the search job functionality.
 For example, if the user wants to check the current jobs in a particular location or search based on a certain skill, which will list all the jobs matching the criteria.
