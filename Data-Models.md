@@ -1,3 +1,5 @@
+# UML Representing the relationships.
+https://www.lucidchart.com/invitations/accept/d9f43746-a772-4f59-922b-1baced686504
 ## User to User Relationship
 The project supports a user to user relation. This feature is achieved after the user registers on the portal these users on the website are allowed to follow each other using the search user functionality of the website.
 Once a user has followed another user they can validate the user to user relation established between them in their profile section. 
