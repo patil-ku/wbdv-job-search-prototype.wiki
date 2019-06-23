@@ -51,3 +51,113 @@ Examples :
 [https://jobs.github.com/positions.json?page=1&search=code](https://jobs.github.com/positions.json?page=1&search=code)
 
 ### [Company details API](https://www.fullcontact.com/developer/company-api/)
+Sample OUTPUT 
+
+```json
+{
+    "status" : 200,
+    "requestId" : "9ffd07d9-2ef9-4fd6-994a-228472a5be6f",
+    "category" : [ {
+    "name" : "Other",
+    "code" : "OTHER"
+    } ],
+    "logo" : "https://d2ojpxxtu63wzl.cloudfront.net/static/e9f3aeb8965684906efa7ae514988ffb_0837a93ef09a70f8b9ff73efac18176225fd0b9cb8bf84a60c5926701b4c5033",
+    "website" : "https://www.fullcontact.com",
+    "languageLocale" : "en",
+    "industries": [ {
+    "type": "SIC",
+    "name": "Computer Peripheral Equipment, Nec",
+    "code": "3577"
+    },
+    ...],
+    "organization" : {
+    "name" : "FullContact Inc.",
+    "approxEmployees" : 50,
+    "founded" : "2010",
+    "overview" : "Solving the world's contact information problem!",
+    "contactInfo" : {
+        "emailAddresses" : [ {
+        "value" : "support@fullcontact.com",
+        "label" : "support"
+        }, {
+        "value" : "team@fullcontact.com",
+        "label" : "sales"
+        } ],
+        "phoneNumbers" : [ {
+        "number" : "+1 (888) 330-6943",
+        "label" : "other"
+        } ],
+        "addresses" : [ {
+        "addressLine1" : "1200 17th Street",
+        "locality" : "Denver",
+        "region" : {
+            "name" : "Colorado",
+            "code" : "CO"
+        },
+        "country" : {
+            "name" : "United States",
+            "code" : "US"
+        },
+        "postalCode" : "80202",
+        "label" : "work"
+        } ]
+    },
+    "links" : [ {
+        "url" : "https://www.fullcontact.com/developer",
+        "label" : "other"
+    }, {
+        "url" : "https://fullcontact.com/blog",
+        "label" : "blog"
+    },
+    ... ],
+    "images" : [ {
+        "url" : "https://d2ojpxxtu63wzl.cloudfront.net/static/edaa53d9a080aea37ddfb85d775620a9_98a2d7beef6a5b4a53f43da4dd1a90bda21dc18f755394fdbf9b6cf3283853a0",
+        "label" : "twitter"
+    }, {
+        "url" : "https://d2ojpxxtu63wzl.cloudfront.net/static/80885c5e8b570e69bdc55d29aad115cd_a1ce9fb51ea43971d861e452034056d807422a391ac8e27f76ee4a9e803698d1",
+        "label" : "googleplus"
+    }, {
+        "url" : "https://d2ojpxxtu63wzl.cloudfront.net/static/4be5211e4b0129d1c8d41e84f257f343_3d84b3de68d6060243972af12a8ca67c4a595fd86a4419d50bf429e6d778ce2d",
+        "label" : "other"
+    },
+    ... ],
+    "keywords" : [ "APIs", "Boulder", "Contact Management", "Denver", "Developer APIs", "Social Media", "Techstars" ]
+    },
+    "socialProfiles" : [{
+    "bio" : "We're solving the world's contact information problem. Get your contacts under control with @FullContactApp & check out @FullContactAPI for our APIs.",
+    "followers" : 6277,
+    "following" : 1758,
+    "typeId" : "twitter",
+    "typeName" : "Twitter",
+    "url" : "https://twitter.com/FullContactInc",
+    "username" : "FullContactInc",
+    "id" : "142954090"
+    }, {
+    "bio" : "FullContact provides a suite of cloud-based contact management solutions for businesses, developers, and individuals.",
+    "typeId" : "crunchbasecompany",
+    "typeName" : "CrunchBase",
+    "url" : "http://www.crunchbase.com/organization/fullcontact",
+    "username" : "fullcontact"
+    },
+    ... ],
+    "traffic" : {
+    "topCountryRanking" : [ {
+        "rank" : 7770,
+        "locale" : "us"
+    }, {
+        "rank" : 11728,
+        "locale" : "in"
+    }, {
+        "rank" : 11388,
+        "locale" : "gb"
+    } ],
+    "ranking" : [ {
+        "rank" : 18640,
+        "locale" : "global"
+    }, {
+        "rank" : 7770,
+        "locale" : "us"
+    } ]
+    }
+}
+```
