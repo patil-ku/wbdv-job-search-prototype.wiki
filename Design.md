@@ -1,1 +1,0 @@
-![UML Design](https://github.com/patil-ku/wbdv-job-search-prototype/blob/master/Resources/WebDev%20Final%20Project%20UML.jpeg)
